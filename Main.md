@@ -18,4 +18,6 @@ Firstly, invite DuckBot to your server [DuckBot Invite Link](https://discordapp.
 
 Default command prefix is `.d`
 
+To initialize a command, you would type `.d [Command]`
 
+Some commands take multiple attributes, so therefore you would type `.d [Command] [Attribute1] [Attribute2]` and so on with each additional attribute
