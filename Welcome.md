@@ -21,3 +21,15 @@ Default command prefix is `.d`
 To initialize a command, you would type `.d [Command]`
 
 Some commands take multiple attributes, therefore you would type `.d [Command] [Attribute1] [Attribute2]` and so on with each additional attribute.
+
+## Commands
+
+**Standard commands**
+
+**Moderation commands**
+
+***
+
+**Crossguild commands**
+
+**Management commands**
