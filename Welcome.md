@@ -30,6 +30,6 @@ Some commands take multiple attributes, therefore you would type `.d [Command] [
 
 ***
 
-**Crossguild commands**
+[**Crossguild commands**](https://github.com/jaihysc/Discord-DuckBot/wiki/CrossGuild-Commands) Must be whitelisted by owner to execute
 
-**Management commands**
+**Management commands** Can only be executed by the owner of the bot
