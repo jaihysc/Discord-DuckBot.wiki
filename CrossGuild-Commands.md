@@ -1,8 +1,10 @@
 ## `[crossGuild]` - Requires permission `Whitelist`
 
-CrossGuild commands require explicit permission from the owner of the bot, they are the only ones that can whitelist users to use crossGuild commands. See owner management commands [here](Insertlinkhere)
+CrossGuild commands require explicit permission from the owner of the bot, only the owner can whitelist users to use crossGuild commands. See owner management commands [here](Insertlinkhere)
 
 To use crossGuild commands, append the prefix `crossGuild` followed by the command, commands applicable for crossGuild are listed below.
+
+Example: `.d crossGuild ban 123212321 3322233322`
 
 ***
 
