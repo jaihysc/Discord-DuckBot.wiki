@@ -26,7 +26,7 @@ Some commands take multiple attributes, therefore you would type `.d [Command] [
 
 **Standard commands**
 
-**Moderation commands**
+[**Moderation commands**](https://github.com/jaihysc/Discord-DuckBot/wiki/Elevated-Commands) Must have administrator priviledges for guild
 
 ***
 
